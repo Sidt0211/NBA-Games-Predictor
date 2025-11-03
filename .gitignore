@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (optional - if they're large)
+data/
+*.csv
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
